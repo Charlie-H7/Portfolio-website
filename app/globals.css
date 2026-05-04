@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 :root {
+  --primary: 220 80% 60%;
+  /* --primary: 210 100% 50%; */
+  /* --primary: #171717 */
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -26,4 +29,15 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-glow {
+    color: hsl(var(--primary));
+    text-shadow:
+      0 0 5px hsl(0 0% 100% / .3),
+      0 0 10px hsl(var(--primary) / .5),
+      0 0 15px hsl(var(--primary) / .3),
+      0 0 20px hsl(var(--primary) / .2);
+  }
 }

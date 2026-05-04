@@ -7,14 +7,6 @@ import navBar from "./Components/navbar";
 export default function Home(){
   return(
     <>
-      
-      <div className="text-4xl text-gray-500">Todo App</div>
-      {/* // Make the container for the header something else, to somehow center this for something */}
-      <div className="flex flex-col flex-1 text-3xl items-center justify-center bg-zinc font-sans dark:bg-black sm:text-3xl">
-        <h1 className="text-bruh">Charlie Hernandez</h1>
-      </div>
-
-
     {/* <div className="px-4 md:px-6 lg:px-8"> */}
     {/* Card */}
       <div className="border-2 border-red-500 mx-auto w-full max-w-[calc(100%-2rem)] lg:max-w-[calc(100%-4rem)] bg-white/90 dark:bg-gray-800/80 rounded-xl shadow-lg py-8 px-6 space-y-12">
